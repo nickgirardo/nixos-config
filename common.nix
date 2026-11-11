@@ -173,8 +173,9 @@
     # Command line utilities
     #
 
-    # Large file support for git
-    # TODO add git packages here
+    # Git version control
+    # git-lfs is large file support for git
+    git
     git-lfs
 
     # Clipboard functionality in term via `wl-copy` and `wl-paste`
