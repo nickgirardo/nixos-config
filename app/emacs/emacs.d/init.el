@@ -1,5 +1,7 @@
 ;;; init.el --- Emacs configuration -*- lexical-binding: t; -*-
 
+; TODO disable C-x z
+
 ; Load customize configurations
 (setq custom-file (concat user-emacs-directory "custom.el"))
 (when (file-exists-p custom-file)

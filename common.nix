@@ -10,6 +10,7 @@
       # Include home manager is a nixos module (managed by nixos-rebuild)
       inputs.home-manager.nixosModules.home-manager
       # Modules
+      ./modules/emacs.nix
       ./modules/podman.nix
     ];
 
@@ -208,6 +209,8 @@
   programs.steam = {
     enable = true;
   };
+
+  my.emacs.enable = true;
 
   # Some programs need SUID wrappers, can be configured further or are
   # started in user sessions.
