@@ -6,6 +6,7 @@
   # Maybe use browserpass?  Seems like it would be nice for this sort of setup
   programs.firefox = {
     enable = true;
+    package = null;
 
     # Explicitly maintaining legacy behavior
     # TODO switch to an XDG based path like `$XDG_CONFIG_HOME/mozilla/firefox`
