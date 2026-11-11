@@ -157,14 +157,20 @@
     # Alternative web browser, mostly used for testing sites
     ungoogled-chromium
 
-    # Chat application/ spyware
+    # Chat/ spyware
     discord
 
-    # Work chat application
+    # Work chat
     slack
 
-    # Image editing software
+    # 3d modeling etc
+    blender
+
+    # Image editing
     gimp
+
+    # Screen recording/ streaming
+    obs-studio
 
     # Office suite
     libreoffice
