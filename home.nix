@@ -2,6 +2,7 @@
 
 {
   imports = [
+    ./app/bash.nix
     ./app/git.nix
     ./app/firefox.nix
     ./app/gnome_dconf.nix
@@ -53,23 +54,6 @@
     EDITOR = "emacs";
     # Most apps should find default browser with xdg (configured below) but some use this envvar
     DEFAULT_BROWSER = "firefox";
-  };
-
-  programs.bash = {
-    enable = true;
-    shellAliases = {
-      # common typo
-      "sl" = "ls";
-      # git aliases
-      "gs" = "git status";
-      "gap" = "git add -p";
-      "gd" = "git diff -D";
-      "gds" = "git diff -D --staged";
-      "gdl" = "git diff HEAD~ HEAD";
-      "gl" = "git -c color.ui=always log --oneline | head -20";
-
-      "open" = "xdg-open";
-    };
   };
 
   # Set default programs for xdg respecting apps

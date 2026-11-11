@@ -148,6 +148,9 @@
     # Web browser
     firefox
 
+    # Shell
+    bash
+
     # Mail client
     thunderbird
 
