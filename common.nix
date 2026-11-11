@@ -148,8 +148,7 @@
     thunderbird
 
     # Alternative web browser, mostly used for testing sites
-    # TODO swap for ungoogled-chromium
-    chromium
+    ungoogled-chromium
 
     # Chat application/ spyware
     discord
