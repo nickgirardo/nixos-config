@@ -25,46 +25,9 @@
   home.stateVersion = "24.05"; # Please read the comment before changing.
 
   # The home.packages option allows you to install Nix packages into your
-  # environment.
-  home.packages = [
-    # Mail client
-    pkgs.thunderbird
-
-    # Alternative web browser, mostly used for testing sites
-    # TODO swap for ungoogled-chromium
-    pkgs.chromium
-
-    # Chat application/ spyware
-    pkgs.discord
-
-    # Work chat application
-    pkgs.slack
-
-    # Image editing software
-    pkgs.gimp
-
-    # Office suite
-    pkgs.libreoffice
-
-    # Manage AI models
-    pkgs.opencode
-
-    #
-    # Command line utilities
-    #
-
-    # Clipboard functionality in term via `wl-copy` and `wl-paste`
-    pkgs.wl-clipboard
-
-    # Performance monitor
-    pkgs.htop
-
-    # JSON manipulation
-    pkgs.jq
-
-    # Expose a directory as a static server
-    pkgs.simple-http-server
-  ];
+  # environment. For now, I've decided I'd prefer to have packages not managed
+  # by homemanager, leaving this blank in case I change my mind.
+  home.packages = [];
 
   # Home Manager is pretty good at managing dotfiles. The primary way to manage
   # plain files is through 'home.file'.

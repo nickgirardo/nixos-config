@@ -144,11 +144,58 @@
   # List packages installed in system profile. To search, run:
   # $ nix search wget
   environment.systemPackages = with pkgs; [
+    # Mail client
+    thunderbird
+
+    # Alternative web browser, mostly used for testing sites
+    # TODO swap for ungoogled-chromium
+    chromium
+
+    # Chat application/ spyware
+    discord
+
+    # Work chat application
+    slack
+
+    # Image editing software
+    gimp
+
+    # Office suite
+    libreoffice
+
+    # Manage AI models
+    opencode
+
+    # Alternative text-editor
+    # I'll sometimes use this if I just need to make really minor changes
     vim
-    wget
+
+    #
+    # Command line utilities
+    #
+
+    # Large file support for git
+    # TODO add git packages here
     git-lfs
 
+    # Clipboard functionality in term via `wl-copy` and `wl-paste`
+    wl-clipboard
+
+    # Performance monitor
+    htop
+
+    # JSON manipulation
+    jq
+
+    # Expose a directory as a static server
+    simple-http-server
+
+    # Display directory and subdirectory content as a tree
     tree
+
+    # Alternative download util
+    # TODO hasn't been used, probably remove
+    wget
 
     # man pages
     man-pages
