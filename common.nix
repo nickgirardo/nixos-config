@@ -193,10 +193,6 @@
     # Display directory and subdirectory content as a tree
     tree
 
-    # Alternative download util
-    # TODO hasn't been used, probably remove
-    wget
-
     # man pages
     man-pages
     man-pages-posix
