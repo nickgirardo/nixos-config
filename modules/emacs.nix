@@ -11,6 +11,7 @@ let
       epkgs.typescript-mode
       epkgs.vertico
       epkgs.marginalia
+      epkgs.magit
     ]
   );
 in
